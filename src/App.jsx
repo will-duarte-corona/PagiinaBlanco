@@ -167,7 +167,7 @@ function ServiceCard({ service }) {
   useEffect(() => {
     if (previousFlipped.current !== flipped) {
       const activeButton = flipped ? backButtonRef : frontButtonRef
-      activeButton.current?.focus()
+      activeButton.current?.focus({ preventScroll: true })
       previousFlipped.current = flipped
     }
   }, [flipped])
