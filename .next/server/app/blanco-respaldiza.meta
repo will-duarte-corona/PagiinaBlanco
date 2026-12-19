@@ -1,0 +1,33 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/blanco-respaldiza/layout,_N_T_/blanco-respaldiza/page,_N_T_/blanco-respaldiza"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/blanco-respaldiza/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 160,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/72a246d590a659d76f75afdba15925344f5b2b4ee19de17e049fc6296511f240/$/blanco-respaldiza",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/blanco-respaldiza/page"
+    },
+    "isFallback": false
+  }
+}

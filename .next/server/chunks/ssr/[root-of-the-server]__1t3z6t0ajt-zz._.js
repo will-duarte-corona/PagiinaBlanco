@@ -1,0 +1,3 @@
+module.exports=[(()=>{"use strict";return[98421,a=>{var b=a.i(7997);a.s(["default",0,function({children:a}){return(0,b.jsx)("html",{lang:"es",children:(0,b.jsx)("body",{children:a})})},"metadata",0,{title:"Autocares Blanco",description:"Alquiler de autobuses y minibuses para viajar juntos.",icons:{icon:"/favicon.svg"}}])},24951,(a,b,c)=>{b.exports=a.r(18622)},7997,(a,b,c)=>{b.exports=a.r(24951).vendored["react-rsc"].ReactJsxRuntime}]})(),18622,(a,b,c)=>{b.exports=a.x("next/dist/compiled/next-server/app-page-turbo.runtime.prod.js",()=>require("next/dist/compiled/next-server/app-page-turbo.runtime.prod.js"))},46122,function(a){a.n(a.i(98421))}];
+
+//# sourceMappingURL=%5Broot-of-the-server%5D__1t3z6t0ajt-zz._.js.map

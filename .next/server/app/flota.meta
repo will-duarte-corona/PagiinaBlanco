@@ -1,0 +1,33 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/flota/layout,_N_T_/flota/page,_N_T_/flota"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/flota/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 160,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/358e6b6b7c7735f41134e010c3d2435a1ff7cf6b6a9c01408d37e581d44754fc/$/flota",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/flota/page"
+    },
+    "isFallback": false
+  }
+}

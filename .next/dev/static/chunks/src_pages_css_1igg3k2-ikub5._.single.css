@@ -1,0 +1,589 @@
+/* [project]/src/pages.css [app-client] (css) */
+.main-nav a[aria-current="page"]:not(.nav-cta) {
+  color: #b54735;
+  text-underline-offset: 6px;
+  text-decoration: underline;
+}
+
+.subpage-hero {
+  color: #fff;
+  background: #20333b;
+  align-items: center;
+  min-height: clamp(440px, 48vw, 560px);
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.subpage-hero__image, .subpage-hero__shade {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+}
+
+.subpage-hero__image {
+  object-fit: cover;
+  transform: scale(1.015);
+}
+
+.subpage-hero__shade {
+  background: linear-gradient(90deg, #0f1f27eb 0%, #112129b3 48%, #101d2429 100%), linear-gradient(0deg, #0c1b2370, #0000 50%);
+}
+
+.subpage-hero__content {
+  z-index: 1;
+  padding-top: 85px;
+  padding-bottom: 85px;
+  position: relative;
+}
+
+.subpage-hero h1 {
+  letter-spacing: -.065em;
+  max-width: 760px;
+  margin: 24px 0 20px;
+  font-size: clamp(48px, 6.7vw, 82px);
+  font-weight: 400;
+  line-height: 1.02;
+}
+
+.subpage-hero h1 em {
+  color: #ef8066;
+  font-family: var(--serif);
+  letter-spacing: -.045em;
+  margin-top: 4px;
+  font-weight: 400;
+  display: block;
+}
+
+.subpage-hero__description {
+  color: #e2e5e4;
+  max-width: 540px;
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.fleet-intro, .about-story {
+  background: #f8f7f3;
+}
+
+.fleet-intro__grid, .about-story__grid {
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 80px;
+  display: grid;
+}
+
+.fleet-intro h2, .about-story h2, .contact-form h2, .fleet-equipment h2, .about-promise h2, .page-cta h2 {
+  color: #20333b;
+  letter-spacing: -.055em;
+  margin: 17px 0 0;
+  font-size: clamp(36px, 4vw, 54px);
+  font-weight: 400;
+  line-height: 1.12;
+}
+
+.fleet-intro h2 em, .about-story h2 em, .contact-form h2 em, .page-cta h2 em {
+  color: #d65b45;
+  font-family: var(--serif);
+  font-weight: 400;
+}
+
+.fleet-intro__copy p, .about-story__copy > p {
+  color: #606b6b;
+  margin: 0 0 18px;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.fleet-intro__link {
+  color: #18303c;
+  margin-top: 6px;
+  font-weight: 600;
+}
+
+.fleet-capacities, .about-principles {
+  background: #f0eee7;
+}
+
+.capacity-list {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+}
+
+.capacity-card {
+  background: #fbfaf7;
+  border: 1px solid #20333b17;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 160px;
+  display: flex;
+}
+
+.capacity-card__number {
+  color: #c84f3b;
+  letter-spacing: -.07em;
+  font-size: clamp(40px, 5vw, 60px);
+  font-weight: 500;
+  line-height: 1;
+}
+
+.capacity-card__label {
+  color: #626b67;
+  margin-top: 9px;
+  font-size: 13px;
+}
+
+.fleet-equipment, .about-promise {
+  color: #fff;
+  background: #1d333d;
+}
+
+.fleet-equipment__grid {
+  grid-template-columns: .9fr 1.1fr;
+  align-items: center;
+  gap: 90px;
+  display: grid;
+}
+
+.fleet-equipment h2, .about-promise h2 {
+  color: #fff;
+  margin-top: 20px;
+}
+
+.fleet-equipment h2 em, .about-promise h2 em {
+  color: #f09880;
+  font-family: var(--serif);
+  font-weight: 400;
+}
+
+.fleet-equipment__grid > div > p {
+  color: #d0d9d9;
+  max-width: 430px;
+  margin: 20px 0 0;
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.equipment-list {
+  grid-template-columns: 1fr 1fr;
+  gap: 0 22px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+}
+
+.equipment-list li {
+  color: #f4f3ed;
+  border-bottom: 1px solid #ffffff2b;
+  align-items: center;
+  gap: 12px;
+  min-height: 70px;
+  font-size: 13px;
+  line-height: 1.5;
+  display: flex;
+}
+
+.equipment-list li span {
+  color: #f09880;
+  letter-spacing: .1em;
+  font-size: 10px;
+}
+
+.page-cta {
+  background: #e9e6dd;
+}
+
+.page-cta__inner {
+  justify-content: space-between;
+  align-items: center;
+  gap: 36px;
+  display: flex;
+}
+
+.page-cta h2 {
+  margin-top: 18px;
+}
+
+.page-cta .button {
+  flex: none;
+}
+
+.about-story__milestone {
+  text-align: center;
+  background: #eeeae1;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 280px;
+  display: flex;
+}
+
+.about-story__year {
+  color: #c84f3b;
+  font-family: var(--serif);
+  letter-spacing: -.08em;
+  font-size: clamp(84px, 12vw, 140px);
+  line-height: 1;
+}
+
+.about-story__milestone > span:last-child {
+  color: #626b67;
+  max-width: 220px;
+  margin-top: 12px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.about-story__copy h2 {
+  margin-bottom: 22px;
+}
+
+.about-story__copy .eyebrow {
+  margin-bottom: 2px;
+}
+
+.about-principles .section-heading {
+  margin-bottom: 38px;
+}
+
+.principle-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  display: grid;
+}
+
+.principle-card {
+  background: #fbfaf7;
+  border: 1px solid #20333b1a;
+  min-height: 220px;
+  padding: 26px 24px;
+}
+
+.principle-card > span {
+  color: #c84f3b;
+  letter-spacing: .13em;
+  font-size: 11px;
+}
+
+.principle-card h3 {
+  color: #20333b;
+  margin: 34px 0 10px;
+  font-size: 19px;
+  font-weight: 500;
+}
+
+.principle-card p {
+  color: #606b6b;
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+.about-promise__inner {
+  padding-left: 12%;
+}
+
+.about-promise .text-link {
+  margin-top: 27px;
+}
+
+.contact-page {
+  background: #f0eee7;
+}
+
+.contact-page__grid {
+  grid-template-columns: minmax(0, 1.1fr) minmax(320px, .9fr);
+  align-items: stretch;
+  gap: 28px;
+  display: grid;
+}
+
+.contact-form {
+  background: #fbfaf7;
+  padding: clamp(26px, 5vw, 52px);
+}
+
+.contact-form h2 {
+  margin: 16px 0 12px;
+}
+
+.contact-form__intro {
+  color: #606b6b;
+  max-width: 510px;
+  margin-bottom: 28px;
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.contact-form form {
+  gap: 18px;
+  display: grid;
+}
+
+.form-field {
+  gap: 7px;
+  display: grid;
+}
+
+.form-field label {
+  color: #20333b;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.form-field input, .form-field textarea {
+  color: #20333b;
+  width: 100%;
+  min-height: 48px;
+  font: inherit;
+  background: #fff;
+  border: 1px solid #c9cec9;
+  border-radius: 0;
+  padding: 12px 14px;
+  font-size: 14px;
+}
+
+.form-field textarea {
+  resize: vertical;
+  min-height: 140px;
+}
+
+.form-field input:focus, .form-field textarea:focus {
+  outline-offset: 2px;
+  border-color: #b54735;
+  outline: 2px solid #b54735;
+}
+
+.contact-form .button {
+  cursor: pointer;
+  border: 0;
+  width: fit-content;
+  min-width: 190px;
+}
+
+.contact-details {
+  color: #fff;
+  background: #1d333d;
+  align-content: start;
+  gap: 25px;
+  padding: clamp(26px, 4vw, 42px);
+  display: grid;
+}
+
+.contact-details__intro h2 {
+  color: #fff;
+  letter-spacing: -.05em;
+  margin: 17px 0 12px;
+  font-size: clamp(34px, 3.3vw, 46px);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.contact-details__intro h2 em {
+  color: #f09880;
+  font-family: var(--serif);
+  font-weight: 400;
+}
+
+.contact-details__intro > p {
+  color: #d0d9d9;
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.contact-details__block {
+  border-top: 1px solid #ffffff2e;
+  justify-items: start;
+  gap: 6px;
+  padding-top: 17px;
+  display: grid;
+}
+
+.contact-details__block h3 {
+  color: #f09880;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  margin: 0 0 4px;
+  font-size: 11px;
+}
+
+.contact-details__block a, .contact-details__block address {
+  color: #fff;
+  font-size: 14px;
+  font-style: normal;
+  line-height: 1.7;
+  text-decoration: none;
+}
+
+.contact-details__block a:hover {
+  text-underline-offset: 4px;
+  text-decoration: underline;
+}
+
+.contact-details__block .contact-details__map {
+  color: #f5b09c;
+  align-items: center;
+  gap: 8px;
+  margin-top: 3px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-flex;
+}
+
+.footer-nav {
+  align-items: center;
+  gap: 17px;
+  display: flex;
+}
+
+.footer-nav a {
+  color: #626b67;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.footer-nav a:hover {
+  color: #b54735;
+  text-underline-offset: 4px;
+  text-decoration: underline;
+}
+
+.not-found {
+  background: #f8f7f3;
+  min-height: 50vh;
+}
+
+.not-found h1 {
+  color: #20333b;
+  margin: 18px 0 28px;
+  font-size: clamp(36px, 5vw, 60px);
+  font-weight: 400;
+}
+
+@media (max-width: 900px) {
+  .fleet-intro__grid, .about-story__grid {
+    gap: 42px;
+  }
+
+  .fleet-equipment__grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .contact-page__grid {
+    grid-template-columns: minmax(0, 1fr) minmax(270px, .8fr);
+    gap: 18px;
+  }
+
+  .footer-nav {
+    gap: 12px;
+  }
+}
+
+@media (max-width: 600px) {
+  .subpage-hero {
+    min-height: 490px;
+  }
+
+  .subpage-hero__image {
+    object-position: 68% center !important;
+  }
+
+  .subpage-hero__shade {
+    background: linear-gradient(90deg, #0f1f27de, #11212994), linear-gradient(0deg, #0c1b2370, #0000 50%);
+  }
+
+  .subpage-hero__content {
+    padding-top: 70px;
+    padding-bottom: 70px;
+  }
+
+  .subpage-hero h1 {
+    font-size: clamp(45px, 13vw, 62px);
+  }
+
+  .subpage-hero__description {
+    font-size: 15px;
+  }
+
+  .fleet-intro__grid, .about-story__grid, .contact-page__grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .fleet-intro h2, .about-story h2, .contact-form h2, .fleet-equipment h2, .about-promise h2, .page-cta h2 {
+    font-size: 39px;
+  }
+
+  .capacity-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .capacity-card {
+    min-height: 130px;
+  }
+
+  .capacity-card:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .equipment-list {
+    grid-template-columns: 1fr;
+  }
+
+  .equipment-list li {
+    min-height: 58px;
+  }
+
+  .page-cta__inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+  }
+
+  .about-story__milestone {
+    min-height: 220px;
+  }
+
+  .principle-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .principle-card {
+    min-height: 185px;
+  }
+
+  .principle-card h3 {
+    margin-top: 23px;
+  }
+
+  .about-promise__inner {
+    padding-left: 0;
+  }
+
+  .contact-form, .contact-details {
+    padding: 25px 20px;
+  }
+
+  .contact-form .button {
+    width: 100%;
+  }
+
+  .footer-nav {
+    flex-wrap: wrap;
+    order: 3;
+    width: 100%;
+  }
+}
+
+/*# sourceMappingURL=src_pages_css_1igg3k2-ikub5._.single.css.map*/

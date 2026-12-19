@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../app/not-found.jsx"],"sourcesContent":["import Link from 'next/link'\r\n\r\nexport default function NotFound() {\r\n  return (\r\n    <section className=\"not-found section-pad\">\r\n      <div className=\"container\">\r\n        <span className=\"eyebrow\"><span /> 404</span>\r\n        <h1>Esta ruta no está disponible.</h1>\r\n        <Link className=\"button button--dark\" href=\"/\">Volver al inicio</Link>\r\n      </div>\r\n    </section>\r\n  )\r\n}\r\n"],"names":["NotFound","className","href"],"mappings":"gBAAA,EAAA,EAAA,CAAA,CAAA,wBAEe,SAASA,EACtB,MACE,CAAA,EAAA,EAAA,GAAA,EAAC,UAAA,CAAQC,UAAU,iCACjB,CAAA,EAAA,EAAA,IAAA,EAAC,MAAA,CAAIA,UAAU,sBACb,CAAA,EAAA,EAAA,IAAA,EAAC,OAAA,CAAKA,UAAU,oBAAU,CAAA,EAAA,EAAA,GAAA,EAAC,OAAA,CAAA,GAAO,UAClC,CAAA,EAAA,EAAA,GAAA,EAAC,KAAA,UAAG,kCACJ,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,OAAI,CAAA,CAACA,UAAU,sBAAsBC,KAAK,aAAI,yBAIvD"}},
+    {"offset": {"line": 0, "column": 455}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 485}, "map": {"version":3,"sources":["../../../../node_modules/next/src/server/route-modules/app-page/vendored/rsc/react-server-dom-turbopack-server.ts"],"sourcesContent":["module.exports = (\n  require('../../module.compiled') as typeof import('../../module.compiled')\n).vendored['react-rsc']!.ReactServerDOMTurbopackServer\n"],"names":["module","exports","require","vendored","ReactServerDOMTurbopackServer"],"mappings":"AAAAA,EAAOC,OAAO,CACZC,EAAQ,CAAA,CAAA,IAAA,GACRC,QAAQ,CAAC,YAAY,CAAEC,6BAA6B","ignoreList":[0]}},
+    {"offset": {"line": 0, "column": 558}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 565}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 593}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

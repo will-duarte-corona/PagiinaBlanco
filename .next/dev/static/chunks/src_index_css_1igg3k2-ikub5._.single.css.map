@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/src/index.css"],"sourcesContent":["@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap');\r\n\r\n:root {\r\n  font-family: 'DM Sans', 'Segoe UI', sans-serif;\r\n  --serif: 'Playfair Display', Georgia, serif;\r\n  color: #233740;\r\n  background: #f8f7f3;\r\n  font-synthesis: none;\r\n  text-rendering: optimizeLegibility;\r\n  -webkit-font-smoothing: antialiased;\r\n  -moz-osx-font-smoothing: grayscale;\r\n  font-optical-sizing: auto;\r\n  font-weight: 400;\r\n  scroll-behavior: smooth;\r\n}\r\n\r\n* {\r\n  box-sizing: border-box;\r\n}\r\n\r\nbody {\r\n  min-width: 320px;\r\n  margin: 0;\r\n}\r\n\r\nbutton,\r\na {\r\n  -webkit-tap-highlight-color: transparent;\r\n}\r\n\r\nbutton {\r\n  font: inherit;\r\n}\r\n\r\n::selection {\r\n  color: #fff;\r\n  background: #d65b45;\r\n}\r\n\r\n:focus-visible {\r\n  outline: 2px solid #e85c43;\r\n  outline-offset: 4px;\r\n}\r\n"],"names":[],"mappings":"AAEA;;;;;;;;;;;;;;AAcA;;;;AAIA;;;;;AAKA;;;;AAKA;;;;AAIA;;;;;AAKA"}}]
+}

@@ -1,0 +1,43 @@
+/* [project]/src/index.css [app-client] (css) */
+:root {
+  --serif: "Playfair Display", Georgia, serif;
+  color: #233740;
+  font-synthesis: none;
+  text-rendering: optimizelegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  scroll-behavior: smooth;
+  background: #f8f7f3;
+  font-family: DM Sans, Segoe UI, sans-serif;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+}
+
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  font: inherit;
+}
+
+::selection {
+  color: #fff;
+  background: #d65b45;
+}
+
+:focus-visible {
+  outline-offset: 4px;
+  outline: 2px solid #e85c43;
+}
+
+/*# sourceMappingURL=src_index_css_1igg3k2-ikub5._.single.css.map*/
